@@ -20,28 +20,46 @@ export function AboutUsPage() {
         built a way to practice each one specifically until it was solid.
       </p>
       <p>
-        That became the idea behind everything here.
+        That started as a Quant-only tool. It didn't stay that way for long —
+        a GRE score is Verbal and Writing too, and a study plan that only
+        covers a third of the test isn't really a study plan. So the same
+        idea got applied to the rest of the exam: Verbal broken into its real
+        question types instead of one undifferentiated pile, vocabulary
+        taught and re-tested on a schedule instead of crammed once and
+        forgotten, and a place to actually practice the essays instead of
+        just reading about them.
       </p>
 
       <h2>Our philosophy</h2>
       <p>
-        The GRE Quant section doesn't reward doing more math — it rewards
-        getting the right answer, reliably, inside a strict time limit.
-        Those are not the same skill. A large number of GRE Quant questions
-        can be answered correctly without grinding through a full textbook
-        derivation: by backsolving from the answer choices, plugging in
-        convenient numbers, eliminating what can't be right, or simply using
-        number sense. That isn't cheating the test — it's understanding it.
-        So every question here that has a genuine shortcut ships with two
-        solutions: the standard one, so you actually understand the
-        underlying math, and the shortcut, so you know the faster path a
-        strong test-taker would actually use on test day.
+        The GRE doesn't reward doing more practice — it rewards getting the
+        right answer, reliably, inside a strict time limit. Those are not the
+        same skill. A large number of Quant questions can be answered
+        correctly without grinding through a full textbook derivation: by
+        backsolving from the answer choices, plugging in convenient numbers,
+        eliminating what can't be right, or simply using number sense. That
+        isn't cheating the test — it's understanding it. So every question
+        here that has a genuine shortcut ships with two solutions: the
+        standard one, so you actually understand the underlying math, and the
+        shortcut, so you know the faster path a strong test-taker would
+        actually use on test day.
       </p>
       <p>
-        Everything else follows from that same idea. Skills are tracked
-        individually, so you always know exactly what's weak instead of
-        guessing. Practice is recommended from your own mastery map instead
-        of a fixed, one-size-fits-all sequence. And the{" "}
+        Verbal gets the same treatment. Guessing at a Text Completion or
+        Sentence Equivalence blank isn't a vocabulary problem so much as a
+        pattern-recognition problem, and both take a vocabulary you actually
+        have on hand — which is why the{" "}
+        <Link to="/vocab">vocabulary trainer</Link> exists: short lessons,
+        words used in a real story instead of a bare list, and spaced
+        repetition so a word you learned in week one is still there in week
+        six instead of quietly fading, the way flashcards you cram once
+        always do.
+      </p>
+      <p>
+        Everything else follows from the same idea across all three sections.
+        Skills are tracked individually, so you always know exactly what's
+        weak instead of guessing. Practice is recommended from your own
+        mastery map instead of a fixed, one-size-fits-all sequence. And the{" "}
         <Link to="/mock-test">Mock Test</Link> is built to mirror the real
         GRE's section-level adaptivity as closely as possible, so a score
         estimate here actually means something — because the goal was never
@@ -54,10 +72,26 @@ export function AboutUsPage() {
         that's the whole point.
       </p>
 
+      <h2>A note on accuracy</h2>
+      <p>
+        This is a young, growing tool, and content this size — thousands of
+        questions and vocabulary items across Quant and Verbal — doesn't all
+        get hand-checked before it ships. Every item is validated
+        automatically (answer keys, formatting, cross-references), but that
+        catches structural mistakes, not a genuinely wrong explanation or an
+        awkward question. If something looks off while you're practicing, the{" "}
+        <strong>"Report a problem or ask about this question"</strong> link
+        under every question is the fastest way to tell me — it goes straight
+        to review, and if you're signed in you'll see my reply in your{" "}
+        <Link to="/inbox">Inbox</Link>. I'd rather you flag ten things that
+        turn out fine than stay quiet about the one that's actually wrong.
+      </p>
+
       <h2>Contact</h2>
       <p>
-        Every question on this site is written and reviewed by hand — if you
-        spot an error, an unclear explanation, or have a suggestion, the
+        For a question-specific error or unclear explanation, use the report
+        link on that question — it gives me the exact context I need. For
+        anything else — bugs, feature requests, general feedback — the
         fastest way to reach me is to{" "}
         <a
           href="https://github.com/RRejuan/Easy_GRE_QUANT/issues"
